@@ -1,0 +1,4 @@
+Esse projeto está sendo feito com o intuito de aprendizado em funções (def) e na função "with open", o objetivo é criar um programa em Python que permita adicionar, listar, concluir e remover tarefas, salvando-as em um arquivo para que não se percam ao fechar o programa.
+
+---> Explicação das funções:
+    FUNÇÃO CarregarTarefas:
